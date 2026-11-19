@@ -27,6 +27,7 @@ PIXEL_ID = '988007563929955'
 
 # Deux tropes affichés sur chaque carte (le « 18+ » est ajouté d'après content_rating)
 TROPES = {
+    'acces-refuse': 'Enemies to lovers · Patron',
     'la-fille-du-port': 'Mafia · Enemies to lovers',
     'la-case-accompagnee': 'Faux couple · Enemies to lovers',
     'reste': 'Huis clos · Grumpy × Sunshine',
@@ -50,12 +51,12 @@ ORDER = sorted(BY, key=lambda s: BY[s]['created_at'], reverse=True)
 
 # Catégories populaires : (slug, emoji, libellé, romans)
 CATS = [
-    ('enemies-to-lovers', '⚔️', 'Enemies to lovers', ['la-fille-du-port', 'six-ans-de-silence', 'a-armes-inegales', 'a-charge-a-coeur', 'hors-antenne', 'la-cible', 'sang-et-serment', 'la-case-accompagnee']),
+    ('enemies-to-lovers', '⚔️', 'Enemies to lovers', ['acces-refuse', 'la-fille-du-port', 'six-ans-de-silence', 'a-armes-inegales', 'a-charge-a-coeur', 'hors-antenne', 'la-cible', 'sang-et-serment', 'la-case-accompagnee']),
     ('faux-couple', '💍', 'Faux couple', ['la-case-accompagnee', 'pour-de-faux']),
     ('amour-interdit', '🚫', 'Amour interdit', ['off-limits', 'a-charge-a-coeur', 'une-nouvelle-partition']),
-    ('slow-burn', '🔥', 'Slow burn', ['la-fille-du-port', 'six-ans-de-silence', 'a-armes-inegales', 'reste', 'off-limits', 'pour-de-faux', 'noublie-pas-mon-prenom', 'une-nouvelle-partition', 'la-cible', 'hors-antenne', 'a-charge-a-coeur', 'sous-le-masque', 'le-colosse-et-l-etoile']),
+    ('slow-burn', '🔥', 'Slow burn', ['acces-refuse', 'la-fille-du-port', 'six-ans-de-silence', 'a-armes-inegales', 'reste', 'off-limits', 'pour-de-faux', 'noublie-pas-mon-prenom', 'une-nouvelle-partition', 'la-cible', 'hors-antenne', 'a-charge-a-coeur', 'sous-le-masque', 'le-colosse-et-l-etoile']),
     ('huis-clos', '🚪', 'Huis clos', ['reste', 'noublie-pas-mon-prenom', 'hors-antenne', 'la-cible', 'pour-de-faux']),
-    ('milliardaires', '💰', 'Romances de milliardaires', ['a-armes-inegales', 'noublie-pas-mon-prenom', 'une-nouvelle-partition']),
+    ('milliardaires', '💰', 'Romances de milliardaires', ['acces-refuse', 'a-armes-inegales', 'noublie-pas-mon-prenom', 'une-nouvelle-partition']),
     ('prof-etudiante', '🎓', 'Prof et étudiante', ['a-charge-a-coeur']),
     ('hockey', '🏒', 'Hockey', ['off-limits', 'hors-antenne']),
     ('football-americain', '🏈', 'Football américain', ['le-colosse-et-l-etoile']),
@@ -65,7 +66,7 @@ CATS = [
     ('mariage-arrange', '💒', 'Mariage arrangé', ['sang-et-serment']),
     ('pere-celibataire', '👨‍👧', 'Père célibataire', ['une-nouvelle-partition']),
     ('ecart-d-age', '⏳', "Écart d'âge", ['a-charge-a-coeur', 'une-nouvelle-partition']),
-    ('hommes-alpha', '💪', 'Les hommes alpha', ['six-ans-de-silence', 'a-armes-inegales', 'la-case-accompagnee', 'le-colosse-et-l-etoile', 'off-limits', 'a-charge-a-coeur', 'sous-le-masque']),
+    ('hommes-alpha', '💪', 'Les hommes alpha', ['acces-refuse', 'six-ans-de-silence', 'a-armes-inegales', 'la-case-accompagnee', 'le-colosse-et-l-etoile', 'off-limits', 'a-charge-a-coeur', 'sous-le-masque']),
     ('seconde-chance', '🔁', 'Seconde chance', ['sous-le-masque', 'une-nouvelle-partition']),
     ('grumpy-sunshine', '☀️', 'Grumpy × Sunshine', ['reste']),
 ]
