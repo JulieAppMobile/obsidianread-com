@@ -154,6 +154,9 @@
   <meta name="facebook-domain-verification" content="xnh7aa6yw7c30az1rn6q7ctvkrt1t9" />
   <!-- Meta Pixel Code -->
   <script>
+  // Le lien de confirmation Supabase arrive ici avec la clé de connexion dans l'adresse (#access_token=…).
+  // On l'efface AVANT le Pixel, qui envoie l'adresse complète de la page à Meta.
+  if (location.hash || location.search) history.replaceState(null, '', location.pathname);
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};
